@@ -1,0 +1,160 @@
+[
+  {
+    "id": "p1",
+    "name": "Rose Petal Maxi Dress",
+    "nameAr": "فستان ماكسي روز بيتال",
+    "price": 890,
+    "category": "Dresses",
+    "categoryAr": "فساتين",
+    "colors": [
+      "Blush",
+      "Ivory",
+      "Berry",
+      "Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "description": "A flowing button-front maxi dress in soft floral crepe, with a fitted bodice and gathered tiered skirt for easy movement all day.",
+    "descriptionAr": "فستان ماكسي واسع بأزرار أمامية من قماش الكريب المطبع بالورود، بمقاس علوي مضبوط وتنورة متعددة الطبقات لحرية حركة طوال اليوم.",
+    "images": [
+      "/images/pink.jpeg"
+    ],
+    "tag": "New",
+    "inStock": true
+  },
+  {
+    "id": "p2",
+    "name": "Sunbeam Tiered Abaya",
+    "nameAr": "عباية سانبيم المدرجة",
+    "price": 950,
+    "category": "Abayas",
+    "categoryAr": "عبايات",
+    "colors": [
+      "Yellow",
+      "Sage",
+      "Sand"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description": "A cheerful tiered abaya with delicate jacquard florals, puff sleeves, and a relaxed silhouette perfect for everyday wear.",
+    "descriptionAr": "عباية مدرجة مبهجة بزهور جاكار دقيقة وأكمام منفوشة وقصة مريحة، مثالية للاستخدام اليومي.",
+    "images": [
+      "/images/yellow.jpeg"
+    ],
+    "tag": "",
+    "inStock": true
+  },
+  {
+    "id": "p3",
+    "name": "Ivory Bloom Kaftan",
+    "nameAr": "قفطان آيفوري بلوم",
+    "price": 1050,
+    "category": "Kaftans",
+    "categoryAr": "قفاطين",
+    "colors": [
+      "Ivory",
+      "Beige"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "description": "An elegant ivory kaftan with all-over vine embroidery detail, finished with pearl-style buttons and a relaxed tiered hem.",
+    "descriptionAr": "قفطان أنيق بلون آيفوري مطرز بتفاصيل نباتية على كامل القماش، مزين بأزرار لؤلؤية وتنورة مدرجة مريحة.",
+    "images": [
+      "/images/beige.jpeg"
+    ],
+    "tag": "Best Seller",
+    "inStock": true
+  },
+  {
+    "id": "p4",
+    "name": "Mulberry Vine Dress",
+    "nameAr": "فستان مالبيري فاين",
+    "price": 920,
+    "category": "Dresses",
+    "categoryAr": "فساتين",
+    "colors": [
+      "Berry",
+      "Plum",
+      "Rose",
+      "Black",
+      "Navy"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "description": "A rich berry-toned dress with a botanical vine print, puffed sleeves, and a tiered skirt that moves beautifully.",
+    "descriptionAr": "فستان بلون التوت الغني بطبعة نباتية، بأكمام منفوشة وتنورة مدرجة تتحرك بأناقة.",
+    "images": [
+      "/images/red.jpeg"
+    ],
+    "tag": "",
+    "inStock": true
+  },
+  {
+    "id": "p5",
+    "name": "Leopard Trail Two-Piece",
+    "nameAr": "طقم ليوبارد تريل",
+    "price": 1150,
+    "category": "Sets",
+    "categoryAr": "أطقم",
+    "colors": [
+      "Black/White"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "description": "A bold statement set — flowing shirt jacket paired with a matching leopard-print skirt for an effortless layered look.",
+    "descriptionAr": "طقم جريء يجمع بين جاكيت قميص واسع وتنورة مطبعة بنقشة الفهد لإطلالة متعددة الطبقات بلا جهد.",
+    "images": [
+      "/images/black.jpeg"
+    ],
+    "tag": "New",
+    "inStock": true
+  },
+  {
+    "id": "p6",
+    "name": "Blush Garden Abaya",
+    "nameAr": "عباية بلاش جاردن",
+    "price": 780,
+    "category": "Abayas",
+    "categoryAr": "عبايات",
+    "colors": [
+      "Blush",
+      "Sage",
+      "Ivory"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "description": "A lightweight everyday abaya with a subtle floral texture, breathable fabric, and a flattering A-line drape.",
+    "descriptionAr": "عباية يومية خفيفة بملمس زهري دقيق، قماش قابل للتنفس وقصة A-line تبرز القوام بأناقة.",
+    "images": [
+      "/images/beige.jpeg"
+    ],
+    "tag": "",
+    "inStock": false
+  }
+]

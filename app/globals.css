@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@source "../data/products.json";
+
+:root {
+  --cream: #F4EEE3;
+  --cream-2: #EFE6D6;
+  --ink: #231F1C;
+  --berry: #7A2438;
+  --berry-soft: #A85C6B;
+  --gold: #B08D57;
+  --line: rgba(35,31,28,0.14);
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-cream-2: var(--cream-2);
+  --color-ink: var(--ink);
+  --color-berry: var(--berry);
+  --color-berry-soft: var(--berry-soft);
+  --color-gold: var(--gold);
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: "Jost", sans-serif;
+  font-weight: 300;
+}
+
+h1, h2, h3, .font-serif {
+  font-family: "Cormorant Garamond", serif;
+}
+
+.eyebrow {
+  font-family: "Jost", sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--berry);
+  font-weight: 500;
+}
+
+::selection {
+  background: var(--berry);
+  color: var(--cream);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-14px); }
+}
+
+@keyframes ring-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
